@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <AssemblyName>Ignixa.FhirPath.Validator</AssemblyName>
+    <PackageId>ignixa.FhirPath.Validator</PackageId>
+    <Version>1.0.0</Version>
+    <Title>Ignixa FhirPath Static Validator</Title>
+    <Summary>Static analysis tool to validate FhirPath expressions using the Ignixa FhirPath analyzer</Summary>
+    <Description>Wraps the Ignixa.FhirPath.Analysis.FhirPathAnalyzer to provide static validation of FhirPath expressions against FHIR schemas. Multi-version capable through IFhirSchemaProvider abstraction.</Description>
+    <PackageTags>FHIR;FHIRPath;Validation;StaticAnalysis</PackageTags>
+    <Product>Ignixa.FhirPath.Validator</Product>
+    <RootNamespace>Ignixa.FhirPath.Validator</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>12.0</LangVersion>
+
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <GenerateDocumentationFile>True</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Ignixa.FhirPath" Version="0.0.142" />
+    <PackageReference Include="Ignixa.Specification" Version="0.0.142" />
+  </ItemGroup>
+
+</Project>
